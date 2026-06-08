@@ -32,15 +32,15 @@ maven.install(
     name = "events-log_plugin_deps",
     artifacts = [
         "com.zaxxer:HikariCP:5.1.0",
-        # Required only for tests in standalone build mode. In Gerrit tree mode,
-        # this dependency is provided transitively by the acceptance framework.
-        "org.bouncycastle:bcpg-jdk18on:1.83",
     ],
     duplicate_version_warning = "error",
     excluded_artifacts = [
         # Gerrit core already provides slf4j-api. Exclude it here to avoid
         # bundling duplicate classes or causing runtime version conflicts.
         "org.slf4j:slf4j-api",
+        "org.bouncycastle:bcpg-jdk18on",
+        "org.bouncycastle:bcprov-jdk18on",
+        "org.bouncycastle:bcutil-jdk18on",
     ],
     fail_if_repin_required = True,
     fail_on_missing_checksum = True,

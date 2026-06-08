@@ -29,7 +29,6 @@ gerrit_plugin_tests(
     deps = [
         ":events-log__plugin",
         "@events-log_plugin_deps//:com_zaxxer_HikariCP",
-        "@events-log_plugin_deps//:org_bouncycastle_bcpg_jdk18on",
     ],
 )
 
